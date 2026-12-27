@@ -1,10 +1,10 @@
 {
  "app": "app.fieldbook.steelpaint",
- "version": "0.9",
- "code": 9,
- "file": "spanbook-0.9.apk",
+ "version": "0.10",
+ "code": 10,
+ "file": "spanbook-0.10.apk",
  "size": 1391173,
- "sha256": "363ff7ba6a63c708f68af3a93c4b63804dca39ad8278f6a1fbb62b506ec1a5da",
+ "sha256": "d4c64a12eb659bfd9e927b4ac7ef18cf878822987c3c3a10739312092d1231a9",
  "minSdk": 26,
- "notes": "MEWP inspections for boom lifts and scissor lifts, as many a day as you need. Each job remembers its lifts by serial number."
+ "notes": "A PDF of only the MEWP inspections now starts with the inspections, with just the job and the date on top."
 }
