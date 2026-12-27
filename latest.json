@@ -1,10 +1,10 @@
 {
  "app": "app.fieldbook.steelpaint",
- "version": "0.10",
- "code": 10,
- "file": "spanbook-0.10.apk",
- "size": 1391173,
- "sha256": "d4c64a12eb659bfd9e927b4ac7ef18cf878822987c3c3a10739312092d1231a9",
+ "version": "0.11",
+ "code": 11,
+ "file": "spanbook-0.11.apk",
+ "size": 1395269,
+ "sha256": "07b617034a60e129ca9e872959fb6bf137f7e647349bc3d6bbaeca9b5dafd2d8",
  "minSdk": 26,
- "notes": "A PDF of only the MEWP inspections now starts with the inspections, with just the job and the date on top."
+ "notes": "Each lift inspection now fits on one page with its signature, with no draft line or job title. One painting entry can hold several mixes, each with its own time, temperature and batches."
 }
