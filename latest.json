@@ -1,10 +1,10 @@
 {
  "app": "app.fieldbook.steelpaint",
- "version": "0.7",
- "code": 7,
- "file": "spanbook-0.7.apk",
+ "version": "0.8",
+ "code": 8,
+ "file": "spanbook-0.8.apk",
  "size": 1382981,
- "sha256": "96d7e7652e8358f6bfb17b77cbc29801f6805443c4eca9b8ad426efed508560c",
+ "sha256": "d07bfe21de022eb52a7aa80733551dcca38c10905054e6974972ad78afa87b52",
  "minSdk": 26,
- "notes": "Edit or remove a crew member on the day\u2019s hours page. A corrected name still counts as one person for the week, and a removal can be undone."
+ "notes": "The crew is listed foreman, steward, journeymen, apprentices, then everyone else, by last name. Apprentices can be 1st, 2nd or 3rd year."
 }
