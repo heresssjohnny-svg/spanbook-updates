@@ -1,0 +1,10 @@
+{
+ "app": "app.fieldbook.steelpaint",
+ "version": "0.6",
+ "code": 6,
+ "file": "spanbook-0.6.apk",
+ "size": 1378885,
+ "sha256": "8de1d7ed2123a9184abc29a79b190a824d12267fbae6374fc462e479d0cd1414",
+ "minSdk": 26,
+ "notes": "Steward is now one of the crew classes. Later updates come from GitHub, and nothing changes for you."
+}
