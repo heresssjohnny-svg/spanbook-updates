@@ -1,10 +1,10 @@
 {
  "app": "app.fieldbook.steelpaint",
- "version": "0.8",
- "code": 8,
- "file": "spanbook-0.8.apk",
- "size": 1382981,
- "sha256": "d07bfe21de022eb52a7aa80733551dcca38c10905054e6974972ad78afa87b52",
+ "version": "0.9",
+ "code": 9,
+ "file": "spanbook-0.9.apk",
+ "size": 1391173,
+ "sha256": "363ff7ba6a63c708f68af3a93c4b63804dca39ad8278f6a1fbb62b506ec1a5da",
  "minSdk": 26,
- "notes": "The crew is listed foreman, steward, journeymen, apprentices, then everyone else, by last name. Apprentices can be 1st, 2nd or 3rd year."
+ "notes": "MEWP inspections for boom lifts and scissor lifts, as many a day as you need. Each job remembers its lifts by serial number."
 }
