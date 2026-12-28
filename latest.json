@@ -1,10 +1,10 @@
 {
  "app": "app.fieldbook.steelpaint",
- "version": "0.11",
- "code": 11,
- "file": "spanbook-0.11.apk",
- "size": 1395269,
- "sha256": "07b617034a60e129ca9e872959fb6bf137f7e647349bc3d6bbaeca9b5dafd2d8",
+ "version": "0.12",
+ "code": 12,
+ "file": "spanbook-0.12.apk",
+ "size": 1407692,
+ "sha256": "1c3da80c80920104e75e384be05963a715811bb4d8563f9c654660da759be82a",
  "minSdk": 26,
- "notes": "Each lift inspection now fits on one page with its signature, with no draft line or job title. One painting entry can hold several mixes, each with its own time, temperature and batches."
+ "notes": "Each lift inspection and its signature stay on one page in the full daily PDF too. The 646 repair page names the source of each step. Prep, repair and application pages say they follow the maker and that the job spec supersedes them. Lifts now read No problems marked."
 }
