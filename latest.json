@@ -1,10 +1,10 @@
 {
  "app": "app.fieldbook.steelpaint",
- "version": "0.13",
- "code": 13,
- "file": "spanbook-0.13.apk",
- "size": 1444751,
- "sha256": "09e9c328d7960ee1328a9494a2a9a137e6b25efa25de031498e32b310701707b",
+ "version": "0.14",
+ "code": 14,
+ "file": "spanbook-0.14.apk",
+ "size": 1452943,
+ "sha256": "bed5e688e0b1d446bf75345e44c5f5ebf9796eabbbe256eb53c588ad4642f4aa",
  "minSdk": 26,
- "notes": "New Square feet form: measure painted, blasted or power tooled steel from a photo with a known size in it, or from beam sizes. It can draw a diagram from your photo and work out sizes you leave out. The numbers are estimates."
+ "notes": "The app is now called Steel Paint Log. Your records stay as they are. Pro-Cryl Universal Primer is in the ready-made systems, with wet film, dry film and tip sizes from its data sheet. Change them on the coat if the job spec differs, and your readings are checked against yours."
 }
