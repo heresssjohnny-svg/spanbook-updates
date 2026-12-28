@@ -1,10 +1,10 @@
 {
  "app": "app.fieldbook.steelpaint",
- "version": "0.12",
- "code": 12,
- "file": "spanbook-0.12.apk",
- "size": 1407692,
- "sha256": "1c3da80c80920104e75e384be05963a715811bb4d8563f9c654660da759be82a",
+ "version": "0.13",
+ "code": 13,
+ "file": "spanbook-0.13.apk",
+ "size": 1444751,
+ "sha256": "09e9c328d7960ee1328a9494a2a9a137e6b25efa25de031498e32b310701707b",
  "minSdk": 26,
- "notes": "Each lift inspection and its signature stay on one page in the full daily PDF too. The 646 repair page names the source of each step. Prep, repair and application pages say they follow the maker and that the job spec supersedes them. Lifts now read No problems marked."
+ "notes": "New Square feet form: measure painted, blasted or power tooled steel from a photo with a known size in it, or from beam sizes. It can draw a diagram from your photo and work out sizes you leave out. The numbers are estimates."
 }
